@@ -69,8 +69,8 @@ unameFunc32(SyscallDesc *desc, int callnum, Process *process,
 
     strcpy(name->sysname, "Linux");
     strcpy(name->nodename, "m5.eecs.umich.edu");
-    strcpy(name->release, "3.0.0");
-    strcpy(name->version, "#1 Mon Aug 18 11:32:15 EDT 2003");
+    strcpy(name->release, "3.7.0+");
+    strcpy(name->version, "#1 SMP Sat Dec  1 00:00:00 GMT 2012");
     strcpy(name->machine, "armv7l");
 
     name.copyOut(tc->getMemProxy());
@@ -345,7 +345,7 @@ static SyscallDesc syscallDescs32[] = {
     /* 221 */ SyscallDesc("fcntl64", fcntl64Func),
     /* 222 */ SyscallDesc("unused#222", unimplementedFunc),
     /* 223 */ SyscallDesc("unknown#223", unimplementedFunc),
-    /* 224 */ SyscallDesc("gettid", unimplementedFunc),
+    /* 224 */ SyscallDesc("gettid", gettidFunc),
     /* 225 */ SyscallDesc("readahead", unimplementedFunc),
     /* 226 */ SyscallDesc("setxattr", unimplementedFunc),
     /* 227 */ SyscallDesc("lsetxattr", unimplementedFunc),
@@ -389,7 +389,7 @@ static SyscallDesc syscallDescs32[] = {
     /* 265 */ SyscallDesc("clock_nanosleep", unimplementedFunc),
     /* 266 */ SyscallDesc("statfs64", unimplementedFunc),
     /* 267 */ SyscallDesc("fstatfs64", unimplementedFunc),
-    /* 268 */ SyscallDesc("tgkill", unimplementedFunc),
+    /* 268 */ SyscallDesc("tgkill", tgkillFunc<ArmLinux32>),
     /* 269 */ SyscallDesc("utimes", unimplementedFunc),
     /* 270 */ SyscallDesc("arm_fadvise64_64", unimplementedFunc),
     /* 271 */ SyscallDesc("pciconfig_iobase", unimplementedFunc),
@@ -443,7 +443,7 @@ static SyscallDesc syscallDescs32[] = {
     /* 319 */ SyscallDesc("mbind", unimplementedFunc),
     /* 320 */ SyscallDesc("get_mempolicy", unimplementedFunc),
     /* 321 */ SyscallDesc("set_mempolicy", unimplementedFunc),
-    /* 322 */ SyscallDesc("openat", unimplementedFunc),
+    /* 322 */ SyscallDesc("openat", openatFunc<ArmLinux32>),
     /* 323 */ SyscallDesc("mkdirat", unimplementedFunc),
     /* 324 */ SyscallDesc("mknodat", unimplementedFunc),
     /* 325 */ SyscallDesc("fchownat", unimplementedFunc),
@@ -621,7 +621,7 @@ static SyscallDesc syscallDescs64[] = {
     /*  128 */ SyscallDesc("restart_syscall", unimplementedFunc),
     /*  129 */ SyscallDesc("kill", ignoreFunc),
     /*  130 */ SyscallDesc("tkill", unimplementedFunc),
-    /*  131 */ SyscallDesc("tgkill", unimplementedFunc),
+    /*  131 */ SyscallDesc("tgkill", tgkillFunc<ArmLinux64>),
     /*  132 */ SyscallDesc("sigaltstack", unimplementedFunc),
     /*  133 */ SyscallDesc("rt_sigsuspend", unimplementedFunc),
     /*  134 */ SyscallDesc("rt_sigaction", ignoreFunc),
@@ -668,7 +668,7 @@ static SyscallDesc syscallDescs64[] = {
     /*  175 */ SyscallDesc("geteuid", geteuidFunc),
     /*  176 */ SyscallDesc("getgid", getgidFunc),
     /*  177 */ SyscallDesc("getegid", getegidFunc),
-    /*  178 */ SyscallDesc("gettid", unimplementedFunc),
+    /*  178 */ SyscallDesc("gettid", gettidFunc),
     /*  179 */ SyscallDesc("sysinfo", sysinfoFunc<ArmLinux64>),
     /*  180 */ SyscallDesc("mq_open", unimplementedFunc),
     /*  181 */ SyscallDesc("mq_unlink", unimplementedFunc),
