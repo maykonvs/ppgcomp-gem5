@@ -57,9 +57,9 @@ import devices
 from devices import AtomicCluster, KvmCluster
 
 
-default_dtb = 'armv8_gem5_v1_big_little_2_2.dtb'
-default_kernel = 'vmlinux4.3.aarch64'
-default_disk = 'aarch64-ubuntu-trusty-headless.img'
+default_dtb = 'armv7_gem5_vmatt_ex5422.dtb'
+default_kernel = 'vmlinux-4.4-aarch32'
+default_disk = 'aarch32-ubuntu-natty-headless-mjw.img'
 default_rcs = 'bootscript.rcS'
 
 default_mem_size= "2GB"
@@ -216,12 +216,6 @@ def build(options):
     big_model, little_model = cpu_types[options.cpu_type]
 
     all_cpus = []
-    # big cluster
-    if options.big_cpus > 0:
-        system.bigCluster = big_model(system, options.big_cpus,
-                                      options.big_cpu_clock)
-        system.mem_mode = system.bigCluster.memoryMode()
-        all_cpus += system.bigCluster.cpus
 
     # little cluster
     if options.little_cpus > 0:
@@ -229,6 +223,13 @@ def build(options):
                                             options.little_cpu_clock)
         system.mem_mode = system.littleCluster.memoryMode()
         all_cpus += system.littleCluster.cpus
+
+    # big cluster
+    if options.big_cpus > 0:
+        system.bigCluster = big_model(system, options.big_cpus,
+                                      options.big_cpu_clock)
+        system.mem_mode = system.bigCluster.memoryMode()
+        all_cpus += system.bigCluster.cpus
 
     # Figure out the memory mode
     if options.big_cpus > 0 and options.little_cpus > 0 and \
