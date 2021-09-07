@@ -5,168 +5,240 @@ echo "-----POWMON PRESET : test"
 echo "-----POWMON WORKLOAD START : receiver-sha3_256-ecc_secp256k1-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256-ecc_secp256k1-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha3_256-rsa-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256-rsa-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha3_256-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256-ecc_secp256k1-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256-ecc_secp256k1-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256-rsa-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256-rsa-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256-ecc_secp256k1-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256-ecc_secp256k1-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256-rsa-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256-rsa-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256-ecc_secp256k1-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256-ecc_secp256k1-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256-rsa-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256-rsa-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256-warmup : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256-warmup : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha3_256-ecc_secp256k1 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256-ecc_secp256k1 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha3_256-rsa : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256-rsa : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha3_256 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha3_256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha3_256 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256-ecc_secp256k1 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256-ecc_secp256k1 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256-rsa : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256-rsa : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : receiver-sha256 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_receiver_protobuf_hash_sha256_wolfssl.out
+taskset -c 4 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 5 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 6 ./test_receiver_protobuf_hash_sha256_wolfssl.out &
+taskset -c 7 ./test_receiver_protobuf_hash_sha256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : receiver-sha256 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256-ecc_secp256k1 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256-ecc_secp256k1 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256-rsa : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256-rsa : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha3_256 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha3_256_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha3_256_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha3_256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha3_256 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256-ecc_secp256k1 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_ecc_secp256k1_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256-ecc_secp256k1 : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256-rsa : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl_sign_rsa_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256-rsa : 4,5,6,7"
 
 echo "-----POWMON WORKLOAD START : sender-sha256 : 4,5,6,7"
 cd /home/gem5/crypto-profiler/
 /sbin/m5 resetstats
-taskset -c 4,5,6,7 ./test_sender_protobuf_hash_sha256_wolfssl.out
+taskset -c 4 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 5 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 6 ./test_sender_protobuf_hash_sha256_wolfssl.out &
+taskset -c 7 ./test_sender_protobuf_hash_sha256_wolfssl.out
 /sbin/m5 dumpstats
 echo "-----POWMON WORKLOAD COMPLETE : sender-sha256 : 4,5,6,7"
 
