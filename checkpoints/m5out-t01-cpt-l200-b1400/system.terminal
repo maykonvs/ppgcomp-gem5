@@ -1,0 +1,228 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 4.4.0+ (matt@matt-VirtualBox) (gcc version 5.4.0 20160609 (Ubuntu/Linaro 5.4.0-6ubuntu1~16.04.4) ) #1 SMP PREEMPT Fri Jul 7 10:42:15 BST 2017
+[    0.000000] CPU: ARMv7 Processor [410fc0f0] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, PIPT instruction cache
+[    0.000000] Machine model: V2P-CA15
+[    0.000000] Ignoring memory range 0x100000000 - 0x480000000
+[    0.000000] bootconsole [earlycon0] enabled
+[    0.000000] Truncating memory at 0x80000000 to fit in 32-bit physical address space
+[    0.000000] cma: Reserved 16 MiB at 0xfec00000
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] On node 0 totalpages: 524287
+[    0.000000] free_area_init_node: node 0, pgdat 80828a00, node_mem_map ce5f8000
+[    0.000000]   Normal zone: 2862 pages used for memmap
+[    0.000000]   Normal zone: 0 pages reserved
+[    0.000000]   Normal zone: 325632 pages, LIFO batch:31
+[    0.000000]   HighMem zone: 198655 pages, LIFO batch:31
+[    0.000000] PERCPU: Embedded 12 pages/cpu @ce588000 s19724 r8192 d21236 u49152
+[    0.000000] pcpu-alloc: s19724 r8192 d21236 u49152 alloc=12*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 521425
+[    0.000000] Kernel command line: earlyprintk=pl011,0x1c090000 console=ttyAMA0 lpj=19988480 norandmaps loglevel=8 mem=2GB root=/dev/vda1 rw init=/sbin/init vmalloc=768MB
+[    0.000000] log_buf_len individual max cpu contribution: 4096 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 28672 bytes
+[    0.000000] log_buf_len min size: 16384 bytes
+[    0.000000] log_buf_len: 65536 bytes
+[    0.000000] early log buf free: 14460(88%)
+[    0.000000] PID hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.000000] Dentry cache hash table entries: 262144 (order: 8, 1048576 bytes)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 7, 524288 bytes)
+[    0.000000] Memory: 2051696K/2097148K available (6184K kernel code, 190K rwdata, 1660K rodata, 288K init, 171K bss, 29068K reserved, 16384K cma-reserved, 778236K highmem)
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xffc00000 - 0xfff00000   (3072 kB)
+[    0.000000]     vmalloc : 0xd0000000 - 0xff800000   ( 760 MB)
+[    0.000000]     lowmem  : 0x80000000 - 0xcf800000   (1272 MB)
+[    0.000000]     pkmap   : 0x7fe00000 - 0x80000000   (   2 MB)
+[    0.000000]     modules : 0x7f000000 - 0x7fe00000   (  14 MB)
+[    0.000000]       .text : 0x80008000 - 0x807b16a4   (7846 kB)
+[    0.000000]       .init : 0x807b2000 - 0x807fa000   ( 288 kB)
+[    0.000000]       .data : 0x807fa000 - 0x80829980   ( 191 kB)
+[    0.000000]        .bss : 0x8082c000 - 0x80856d08   ( 172 kB)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	Build-time adjustment of leaf fanout to 32.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=32 to nr_cpu_ids=8.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=32, nr_cpu_ids=8
+[    0.000000] NR_IRQS:16 nr_irqs:16 16
+[    0.000000] L2C: failed to init: -19
+[    0.000000] Architected cp15 timer(s) running at 25.16MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5cdd39714, max_idle_ns: 440795202620 ns
+[    0.000022] sched_clock: 56 bits at 25MHz, resolution 39ns, wraps every 4398046511084ns
+[    0.000185] Switching to timer-based delay loop, resolution 39ns
+[    0.001690] Console: colour dummy device 80x30
+[    0.001840] Calibrating delay loop (skipped) preset value.. 9994.24 BogoMIPS (lpj=19988480)
+[    0.002006] pid_max: default: 32768 minimum: 301
+[    0.002535] Mount-cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.002676] Mountpoint-cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.005652] Initializing cgroup subsys io
+[    0.005773] Initializing cgroup subsys memory
+[    0.005940] Initializing cgroup subsys devices
+[    0.006054] Initializing cgroup subsys freezer
+[    0.006167] Initializing cgroup subsys net_cls
+[    0.006278] Initializing cgroup subsys perf_event
+[    0.006510] CPU: Testing write buffer coherency: ok
+[    0.007342] /cpus/cpu@0x0 missing clock-frequency property
+[    0.007486] /cpus/cpu@0x1 missing clock-frequency property
+[    0.007706] /cpus/cpu@0x2 missing clock-frequency property
+[    0.007853] /cpus/cpu@0x3 missing clock-frequency property
+[    0.008004] /cpus/cpu@0x104 missing clock-frequency property
+[    0.008161] /cpus/cpu@0x105 missing clock-frequency property
+[    0.008323] /cpus/cpu@0x106 missing clock-frequency property
+[    0.008490] /cpus/cpu@0x107 missing clock-frequency property
+[    0.008615] CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+[    0.009170] Setting up static identity map for 0x800082c0 - 0x80008318
+[    0.040460] CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+[    0.052684] CPU2: thread -1, cpu 2, socket 0, mpidr 80000002
+[    0.064936] CPU3: thread -1, cpu 3, socket 0, mpidr 80000003
+[    0.077092] CPU4: thread -1, cpu 4, socket 1, mpidr 80000104
+[    0.089335] CPU5: thread -1, cpu 5, socket 1, mpidr 80000105
+[    0.101594] CPU6: thread -1, cpu 6, socket 1, mpidr 80000106
+[    0.113858] CPU7: thread -1, cpu 7, socket 1, mpidr 80000107
+[    0.114099] Brought up 8 CPUs
+[    0.114824] SMP: Total of 8 processors activated (79953.92 BogoMIPS).
+[    0.114942] CPU: All CPU(s) started in SVC mode.
+[    0.116777] devtmpfs: initialized
+[    0.127834] VFP support v0.3: implementor 41 architecture 4 part 30 variant a rev 0
+[    0.129533] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.143603] NET: Registered protocol family 16
+[    0.149322] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.182920] cpuidle: using governor ladder
+[    0.195017] cpuidle: using governor menu
+[    0.205402] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 4
+[    0.205410] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 6
+[    0.205418] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 7
+[    0.205425] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 5
+[    0.205452] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 1
+[    0.205456] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 6
+[    0.205486] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 2
+[    0.205515] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 3
+[    0.205519] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 7
+[    0.205527] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 5
+[    0.205530] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 6
+[    0.205545] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 1
+[    0.205560] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 2
+[    0.205564] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 7
+[    0.205579] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 3
+[    0.205582] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 5
+[    0.205583] hw-breakpoint: CPU 6 failed to disable vector catch
+[    0.205597] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 1
+[    0.205612] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 2
+[    0.205627] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 3
+[    0.207146] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 4
+[    0.207231] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 4
+[    0.207347] hw-breakpoint: Debug register access (0xee113e93) caused undefined instruction on CPU 0
+[    0.207523] hw-breakpoint: Debug register access (0xee013e90) caused undefined instruction on CPU 0
+[    0.207689] hw-breakpoint: Debug register access (0xee003e17) caused undefined instruction on CPU 0
+[    0.207976] Serial: AMBA PL011 UART driver
+[    0.208709] 1c090000.uart: ttyAMA0 at MMIO 0x1c090000 (irq = 23, base_baud = 0) is a PL011 rev3
+[    0.208901] console [ttyAMA0] enabled
+[    0.208901] console [ttyAMA0] enabled
+[    0.209044] bootconsole [earlycon0] disabled
+[    0.209044] bootconsole [earlycon0] disabled
+[    0.267384] vgaarb: loaded
+[    0.269310] SCSI subsystem initialized
+[    0.270320] libata version 3.00 loaded.
+[    0.271491] pps_core: LinuxPPS API ver. 1 registered
+[    0.271604] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.271891] PTP clock support registered
+[    0.277831] clocksource: Switched to clocksource arch_sys_counter
+[    0.330371] NET: Registered protocol family 2
+[    0.333463] TCP established hash table entries: 16384 (order: 4, 65536 bytes)
+[    0.334598] TCP bind hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.335736] TCP: Hash tables configured (established 16384 bind 16384)
+[    0.336171] UDP hash table entries: 1024 (order: 3, 32768 bytes)
+[    0.336517] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+[    0.337956] NET: Registered protocol family 1
+[    0.338235] PCI: CLS 0 bytes, default 64
+[    0.348410] futex hash table entries: 2048 (order: 5, 131072 bytes)
+[    0.348978] audit: initializing netlink subsys (disabled)
+[    0.349375] audit: type=2000 audit(0.339:1): initialized
+[    0.357357] zbud: loaded
+[    0.358994] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.359403] fuse init (API version 7.23)
+[    0.363620] bounce: pool size: 64 pages
+[    0.363688] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    0.364049] io scheduler noop registered (default)
+[    0.364090] io scheduler deadline registered
+[    0.364144] io scheduler cfq registered
+[    0.364415] PCI host bridge /pci ranges:
+[    0.364450]   No bus range found for /pci, using [bus 00-ff]
+[    0.364498]    IO 0x2f000000..0x2f00ffff -> 0x00000000
+[    0.364539]   MEM 0x40000000..0x7fffffff -> 0x40000000
+[    0.367023] pci-host-generic 30000000.pci: PCI host bridge to bus 0000:00
+[    0.367077] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.367119] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.367165] pci_bus 0000:00: root bus resource [mem 0x40000000-0x7fffffff]
+[    0.367226] pci 0000:00:01.0: [1af4:1000] type 00 class 0xff0000
+[    0.367278] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[    0.367332] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.367528] PCI: bus0: Fast back to back transfers disabled
+[    0.367602] pci 0000:00:01.0: BAR 6: assigned [mem 0x40000000-0x400007ff pref]
+[    0.367656] pci 0000:00:01.0: BAR 0: assigned [io  0x1000-0x101f]
+[    0.367867] virtio-pci 0000:00:01.0: enabling device (0040 -> 0041)
+[    0.367917] virtio-pci 0000:00:01.0: virtio_pci: leaving for legacy driver
+[    0.372085] [drm] Initialized drm 1.1.0 20060810
+[    0.372264] [drm] found ARM HDLCD version r0p0
+[    0.372695] drm_vencoder virt-encoder: Falling back to first CRTC
+[    0.372897] hdlcd 2b000000.hdlcd: bound virt-encoder (ops drm_vencoder_ops)
+[    0.372949] [drm] Supports vblank timestamp caching Rev 2 (21.10.2013).
+[    0.372994] [drm] No driver support for vblank timestamp query.
+[    0.406118] Console: switching to colour frame buffer device 240x67
+[    0.421601] hdlcd 2b000000.hdlcd: fb0:  frame buffer device
+[    0.441795] brd: module loaded
+[    0.448827] loop: module loaded
+[    0.454410] nbd: registered device at major 43
+[    0.460566]  vda: vda1
+[    0.468480] drbd: initialized. Version: 8.4.5 (api:1/proto:86-101)
+[    0.468527] drbd: built-in
+[    0.468549] drbd: registered as block device major 147
+[    0.468974] rbd: loaded
+[    0.469843] zram: Added device: zram0
+[    0.482421] e1000: Intel(R) PRO/1000 Network Driver - version 7.3.21-k8-NAPI
+[    0.482576] e1000: Copyright (c) 1999-2006 Intel Corporation.
+[    0.483106] e1000e: Intel(R) PRO/1000 Network Driver - 3.2.6-k
+[    0.483225] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[    0.483756] igb: Intel(R) Gigabit Ethernet Network Driver - version 5.3.0-k
+[    0.483893] igb: Copyright (c) 2007-2014 Intel Corporation.
+[    0.484409] ixgb: Intel(R) PRO/10GbE Network Driver - version 1.0.135-k2-NAPI
+[    0.484548] ixgb: Copyright (c) 1999-2008 Intel Corporation.
+[    0.485034] ns83820.c: National Semiconductor DP83820 10/100/1000 driver.
+[    0.489708] mousedev: PS/2 mouse device common for all mice
+[    0.493248] rtc-pl031 1c170000.rtc: rtc core: registered pl031 as rtc0
+[    0.493877] i2c /dev entries driver
+[    0.496581] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.498828] ipip: IPv4 over IPv4 tunneling driver
+[    0.501957] gre: GRE over IPv4 demultiplexor driver
+[    0.502105] ip_gre: GRE over IPv4 tunneling driver
+[    0.514557] NET: Registered protocol family 10
+[    0.520173] mip6: Mobile IPv6
+[    0.520307] sit: IPv6 over IPv4 tunneling driver
+[    0.527298] ip6_gre: GRE over IPv6 tunneling driver
+[    0.530773] NET: Registered protocol family 17
+[    0.531340] NET: Registered protocol family 33
+[    0.531448] Key type rxrpc registered
+[    0.531538] Key type rxrpc_s registered
+[    0.531807] 8021q: 802.1Q VLAN Support v1.8
+[    0.540054] sctp: Hash tables configured (established 65536 bind 65536)
+[    0.542080] 9pnet: Installing 9P2000 support
+[    0.542506] Key type ceph registered
+[    0.544078] libceph: loaded (mon/osd proto 15/24)
+[    0.545245] Registering SWP/SWPB emulation handler
+[    0.548290] registered taskstats version 1
+[    0.548804] zswap: loaded using pool lzo/zbud
+[    0.550559] rtc-pl031 1c170000.rtc: setting system clock to 2009-01-01 00:00:01 UTC (1230768001)
+[    1.091844] input: AT Raw Set 2 keyboard as /devices/platform/1c060000.kmi/serio0/input/input0
+[    2.996786] input: PS/2 Generic Mouse as /devices/platform/1c070000.kmi/serio1/input/input2
+[    3.000404] EXT4-fs (vda1): mounting ext3 file system using the ext4 subsystem
+[    3.008753] EXT4-fs (vda1): mounted filesystem with ordered data mode. Opts: (null)
+[    3.008829] VFS: Mounted root (ext3 filesystem) on device 254:1.
+[    3.009529] devtmpfs: mounted
+[    3.009858] Freeing unused kernel memory: 288K (807b2000 - 807fa000)
+[    3.120305] random: init urandom read with 12 bits of entropy available
+[    3.261639] EXT4-fs (vda1): re-mounted. Opts: (null)
+Checkpointing simulation...
+Loading new script...
